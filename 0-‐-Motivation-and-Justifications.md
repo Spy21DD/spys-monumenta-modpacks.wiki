@@ -14,9 +14,9 @@
 - CIT Resewn: Required for the Monumenta Resource Pack to work.
 - Cloth Config: Dependency of CIT Resewn.
 - Enhanced Block Entities: Required for the Monumenta Resource Pack to work.
-- Entity Model Features: Required for the Monumenta Resource Pack to work.
-- Entity Texture Features: Required for the Monumenta Resource Pack to work.
-- Fabric API: Core dependency for most Fabric modifications.
+- [Entity Model Features](https://github.com/Traben-0/Entity_Model_Features): Required for the Monumenta Resource Pack to work.
+- [Entity Texture Features](https://github.com/Traben-0/Entity_Texture_Features): Required for the Monumenta Resource Pack to work.
+- [Fabric API](https://github.com/FabricMC/fabric): Core dependency for most Fabric modifications.
 - [FerriteCore](https://github.com/malte0811/FerriteCore): Saves substantial amounts of memory. See [the official writeup](https://github.com/malte0811/FerriteCore/blob/1.20.0/summary.md) for more details.
 - [ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast): Improves framerate on systems when your CPU is the bottleneck and improves GPU throughput by batching draw calls. See the GitHub README for more details.
 - [Indium](https://github.com/comp500/Indium): An addon for Sodium that provides Fabric API support. This mod is not a dependency of anything else in my modpacks and I may remove it in the future.
