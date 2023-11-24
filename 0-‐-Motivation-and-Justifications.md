@@ -1,21 +1,19 @@
-# This Page is still WIP
-
 # The Motivations behind my Modpacks
+**Spy's Lightweight Monumenta** is aimed at players unfamiliar with Minecraft modding who have recently joined Monumenta. It is a good starting foundation (similar to Additive) but I have deliberately taken a highly conservative approach. Most quality of life (QoL) features that OptiFine includes are not in this modpack. My goal is to get this modpack to target as large a net of players as possible, which unfortunately means eschewing those who use anything other than Windows. It is quite the irony that I'm forced to target a closed-source operating system yet I wish to advance FOSS ideals.
+
+**Spy's Full-Fat Monumenta** is the modpack I personally use while playing Monumenta. It uses all of the mods from the lightweight pack and adds on Monumenta-specific QoL to achieve an experience that mirrors the mostly vanilla nature of Monumenta. Since I am firstly a player, then a moderator, a developer, and lastly a community content creator, I have not included several mods that I would find useful as a moderator/developer/content creator but not as a normal player. These mods will be given an "honorable mentions" page on this wiki.
 
 # Why Fabric?
-- Forge/Fabric are both modloaders -> what's a modloader
-- Forge & Fabric are both open source
-- Fabric is lightweight
-- Mainly because the Monumenta mods are on Fabric lul
-- [Latest Fabric 1.19.4 release at time of writing](https://github.com/FabricMC/fabric/releases/tag/0.87.2%2B1.19.4) is free for download off of GitHub and is 1.94 MB
-- Latest Forge 1.19.4 release at the time of writing is 6.8 MB
+First, some definitions and context. A modloader is a program that runs alongside Minecraft to run all of the mods you want to use while playing. For most of Minecraft's lifespan, Forge has been the go-to modloader because it was the first and includes a large amount of useful code for modification developers. That all changed when Forge took too long to update when Minecraft 1.14 released, and the fine folks at Fabric MC seized the opportunity to [announce their new modloader](https://fabricmc.net/2018/12/10/announcement.html). Fabric takes a different approach compared to Forge. It is lightweight and only contains the essentials to load mods and give them application programmer interfaces rather than a full suite of code for modification development. As a rather biased example, the latest [Fabric 1.19.4 release](https://github.com/FabricMC/fabric/releases/tag/0.87.2%2B1.19.4) at the time of writing weighs in at 1.94 MB and is free for download off of GitHub. For contrast, the latest Forge 1.19.4 release at the time of writing is 6.8 MB and you must either build it yourself from [Forge's GitHub repository](https://github.com/MinecraftForge/MinecraftForge) or sit through some rather intrusive ads on Forge's website for a prebuilt .jar file. This marked difference in how each modloader treats players and developers has led to many devlopers migrating to Fabric for its merits at the cost of convenience.
+
+All of that previous paragraph is well and good, but I wouldn't have Fabric modpacks to make if the mods weren't on Fabric. Thankfully, the main modification for Monumenta, [Njol's Unofficial Monumenta Mod](https://github.com/Njol/UnofficialMonumentaMod), was built using Fabric rather than Forge and subsequent mods such as [Vlado's Gross Hacks](https://github.com/Vladomeme/gross-hacks), [USBPlus](https://github.com/U5B/usbplus), and [Provismet's Dynamic Fullbright](https://github.com/Provismet/Dynamic-Fullbright) followed.
 
 # Justifications for Modifications (Both Modpacks)
-- CIT Resewn: Required for the Monumenta Resource Pack to work.
-- Cloth Config: Dependency of CIT Resewn.
-- Enhanced Block Entities: Required for the Monumenta Resource Pack to work.
-- [Entity Model Features](https://github.com/Traben-0/Entity_Model_Features): Required for the Monumenta Resource Pack to work.
-- [Entity Texture Features](https://github.com/Traben-0/Entity_Texture_Features): Required for the Monumenta Resource Pack to work.
+- [CIT Resewn](https://github.com/SHsuperCM/CITResewn): Adds support for OptiFine's (MCPatcher's) custom item textures for Fabric. Required for the Monumenta Resource Pack to work.
+- [Cloth Config](https://github.com/shedaniel/cloth-config): A client-side API for Fabric. Dependency of CIT Resewn.
+- [Enhanced Block Entities](https://github.com/FoundationGames/EnhancedBlockEntities): Adds support for rendering block entities and includes some light performance improvements. Required for the Monumenta Resource Pack to work.
+- [Entity Model Features](https://github.com/Traben-0/Entity_Model_Features): Adds support for custom mob models. Required for the Monumenta Resource Pack to work.
+- [Entity Texture Features](https://github.com/Traben-0/Entity_Texture_Features): Adds support for custom mob textures. This combination of ETF, EMF, and EBE is a replacement and improvement over using just Custom Entity Models and it gets around a common bug where custom entity models aren't loaded in properly. Required for the Monumenta Resource Pack to work.
 - [Fabric API](https://github.com/FabricMC/fabric): Core dependency for most Fabric modifications.
 - [FerriteCore](https://github.com/malte0811/FerriteCore): Saves substantial amounts of memory. See [the official writeup](https://github.com/malte0811/FerriteCore/blob/1.20.0/summary.md) for more details.
 - [ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast): Improves framerate on systems when your CPU is the bottleneck and improves GPU throughput by batching draw calls. See the GitHub README for more details.
@@ -27,7 +25,8 @@
 - [Sodium](https://github.com/CaffeineMC/sodium-fabric): **The** mod to use for Minecraft optimization. Vastly outperforms OptiFine and OptiFabric on most modern hardware (anything that supports OpenGL 4.6+) in improving FPS.
 - [Sodium Extra](https://modrinth.com/mod/PtjYWJkn): A Sodium addon that ports additional OptiFine features such as animation and particle settings.
 - [Starlight](https://github.com/PaperMC/Starlight): Significantly improves the Minecraft lighting engine which results in better FPS. This mod will be removed from my modpacks when Monumenta updates to Minecraft 1.20+ as Mojang significantly overhauled the vanilla lighting engine and fixed many of the performance issues Starlight addresses.
-- [YOSBR](https://github.com/shedaniel/your-options-shall-be-respected) (Your Options Shall Be Respected): Allows user-defined configuration files to take precedence when starting Minecraft. This modification is mainly included for power users and those who want to import a configuration file from a different Fabric installation into this one.
+- [YOSBR](https://github.com/shedaniel/your-options-shall-be-respected) (Your Options Shall Be Respected): Allows user-defined configuration files to take precedence when starting Minecraft. This modification is included to force better default configuration options, for power users, and for those who want to import a configuration file from a different Fabric installation into this one.
+- [Zoomify](https://github.com/isXander/Zoomify): The only QoL modification I've included in the lightweight pack as zoom is a highly used feature. This mod can be safely disabled if you dislike zoom mods.
 
 # Justifications for Modifications (Full-Fat Exclusive)
-TBD
+This section is WIP
