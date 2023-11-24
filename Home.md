@@ -10,5 +10,5 @@ This is currently a work in progress; feel free to suggest edits or open new iss
 
 # Optional Readings
 [0 - Motivation and Justifications](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/0-%E2%80%90-Motivation-and-Justifications)\
-[Appendix A - Using YOSBR to Import Your Own Configurations](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/Appendix-A:-Using-YOSBR-to-Import-Your-Own-Configurations)\
+[Appendix A - Using YOSBR to Import Your Own Configurations](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/Appendix-A-%E2%80%90-Using-YOSBR-to-Import-Your-Own-Configurations)\
 [Appendix B - Honorable Mentions, or Mods I Didn't Include](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/Appendix-B-%E2%80%90-Honorable-Mentions,-or-Mods-I-Didn't-Include)
