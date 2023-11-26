@@ -38,7 +38,7 @@ Adapted from the famous [#rp-discussion pinned post](https://discord.com/channel
   * Downgrade Entity Texture Features to 4.5.1. Due to a quirk of OptiFine's pattern matching for names, some NPCs with colored names won't match the resource pack's expected pattern. This will hopefully be fixed in a future resource pack release.
 
 * Custom trident textures don't work when held
- * Download and install [Njol's Unofficial Monumenta Mod](https://modrinth.com/mod/unofficial-monumenta-mod)
+  * Download and install [Njol's Unofficial Monumenta Mod](https://modrinth.com/mod/unofficial-monumenta-mod)
 
 * Custom trident textures don't work when the trident is thrown
   * Use [Vlado's Gross Hacks](https://github.com/Vladomeme/gross-hacks/releases/). Be warned that this may impact your computer's performance.
