@@ -17,7 +17,7 @@ All of that previous paragraph is well and good, but I wouldn't have Fabric modp
 - [Fabric API](https://github.com/FabricMC/fabric): Core dependency for most Fabric modifications.
 - [FerriteCore](https://github.com/malte0811/FerriteCore): Saves substantial amounts of memory. See [the official writeup](https://github.com/malte0811/FerriteCore/blob/1.20.0/summary.md) for more details.
 - [ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast): Improves framerate on systems when your CPU is the bottleneck and improves GPU throughput by batching draw calls. See the GitHub README for more details.
-- [Indium](https://github.com/comp500/Indium): An addon for Sodium that provides Fabric API support. This mod is not a dependency of anything else in my modpacks and I may remove it in the future.
+- [Indium](https://github.com/comp500/Indium): An addon for Sodium that provides Fabric API support. This mod is not a dependency of anything else in my modpacks but for some reason block entities such as chests render strangely without it.
 - [Mod Menu](https://github.com/TerraformersMC/ModMenu): A friendly user interface to manage and change installed mod configurations and settings. This is essentially a soft dependency unless you don't mind editing configuration files by hand.
 - [Puzzle](https://github.com/PuzzleMC/Puzzle): Unifies OptiFine alternative mods, includes ports of a few OptiFine features, and contains some performance improvements. Required for the Monumenta Resource Pack to work.
 - [Reese's Sodium Options](https://github.com/FlashyReese/reeses-sodium-options): Replaces Sodium's options screen to improve the user interface. This mod is not a dependency of anything else in my modpacks.
