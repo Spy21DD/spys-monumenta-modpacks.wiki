@@ -1,9 +1,9 @@
 # Why Do I Need a Third-Party Launcher?
 TL;DR: for convenience.\
-For a longer explanation, any third party launcher worth its salt will have three things that make it better than the vanilla Minecraft launcher:
+For a longer explanation, any third party launcher worth its salt will have at least these three things that make it better than the vanilla Minecraft launcher:
 1. It is open-source and thus easy to modify and troubleshoot
 2. It will have faster loading times because it doesn't have built in telemetry and other frankly spooky features
-3. It offers greater convenience than the vanilla launcher's "installations" system for downloading, installing, and managing modifications.
+3. It offers greater convenience than the vanilla launcher's "installations" system for downloading, installing, and managing modifications
 
 The following sections detail two launchers that I personally recommend, and both will work with my modpacks.
 
