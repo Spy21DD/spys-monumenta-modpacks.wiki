@@ -1,4 +1,4 @@
-# This Page is still a WIP
+# This page is still a WIP, feel free to suggest edits/additions
 
 # How to Read This Page
 * This is a common problem
@@ -6,8 +6,10 @@
   * This is a secondary solution to your problem
 
 # Fabric Installation Issues
-* My Fabric instance refuses to load because of a missing or mismatched Java version
-  * Refer to my guide on how to install Java here
+* My game refuses to load because of a missing or mismatched Java version
+  * Refer to my guide on how to install Java [here](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/1-%E2%80%90-Setting-up-a-Third-Party-Launcher#instructions)
+* One of my mods is preventing my game from loading
+  * This could be caused by a variety of issues. The most common problem is that you're missing a dependency, which should be listed in the error report on Prism.
 
 # Monumenta Resource Pack Issues
 Adapted from the famous [#rp-discussion pinned post](https://discord.com/channels/313066655494438922/481866127471804427/1105461367848325160)
