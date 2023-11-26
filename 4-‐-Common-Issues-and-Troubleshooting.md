@@ -5,10 +5,22 @@
   * This is one possible solution to your problem. If this top solution doesn't work for you...
   * This is a secondary solution to your problem
 
+# Fabric Installation Issues
+* My Fabric instance refuses to load because of a missing or mismatched Java version
+  * Refer to my guide on how to install Java here
+
 # Monumenta Resource Pack Issues
+Adapted from the famous [#rp-discussion pinned post](https://discord.com/channels/313066655494438922/481866127471804427/1105461367848325160)
 * I can't see any custom textures
   * Install [OptiFine](https://optifine.net/downloads)
-  * If you are using a Fabric installation, install Entity Model Features 1.0.2, Entity Texture Features 4.5.1, Enhanced Block Entities 0.9+, and CIT Resewn 1.1.3 (all for 1.19.4 or above)
+  * If you are using a Fabric installation, install Entity Model Features 1.0.2, Entity Texture Features 4.5.1, Enhanced Block Entities 0.9+, and CIT Resewn 1.1.3 (all for 1.19.4 or above). Do not use both OptiFabric and these mods at the same time.
+
+* Custom textures with animations cause frame drops or the resource pack in general causes frame drops
+  * In /.minecraft/config/citresewn.json, change "cache_ms": 50 to "cache_ms": 5000 (This is the default if you use either one of my modpacks)
+  * Install NickNackGus's custom build of CIT Resewn available [here](https://discord.com/channels/313066655494438922/320923526133579776/1107360701028237394) (This is included by default if you use either one of my modpacks)
+  * Switch from OptiFine/OptiFabric to a Fabric installation with Entity Model Features 1.0.2, Entity Texture Features 4.5.1, Enhanced Block Entities 0.9+, and CIT Resewn 1.1.3 (all for 1.19.4 or above).
+  * Disable the Continuity mod
+  * If you are using Model Gap Fix, set Quad_expansion to 0 in the configuration
 
 * I'm using a Fabric installation and NPC/Iron Golems have missing textures and weird model issues
   * Enable "Use OptiFine folder" in your Custom Entity Models configuration
@@ -28,10 +40,6 @@
 
 * Custom trident textures don't work when the trident is thrown
   * Use [Vlado's Gross Hacks](https://github.com/Vladomeme/gross-hacks/releases/). Be warned that this may impact your computer's performance.
-
-* Custom textures with animations cause frame drops or the resource pack in general causes frame
-  * Disable the Continuity mod
-  * If you are using Model Gap Fix, set Quad_expansion to 0 in the configuration
 
 # Monumenta Music Pack Issues
 * The custom music doesn't seem to play
