@@ -15,6 +15,7 @@ All of that previous paragraph is well and good, but I wouldn't have Fabric modp
 - [Entity Model Features](https://github.com/Traben-0/Entity_Model_Features): Adds support for custom mob models. Required for the Monumenta Resource Pack to work.
 - [Entity Texture Features](https://github.com/Traben-0/Entity_Texture_Features): Adds support for custom mob textures. This combination of ETF, EMF, and EBE is a replacement and improvement over using just Custom Entity Models and it gets around a common bug where custom entity models aren't loaded in properly. Required for the Monumenta Resource Pack to work.
 - [Fabric API](https://github.com/FabricMC/fabric): Core dependency for most Fabric modifications.
+- [Fabric Language Kotlin](https://github.com/FabricMC/fabric-language-kotlin): Dependency of Zoomify.
 - [FerriteCore](https://github.com/malte0811/FerriteCore): Saves substantial amounts of memory. See [the official writeup](https://github.com/malte0811/FerriteCore/blob/1.20.0/summary.md) for more details.
 - [ImmediatelyFast](https://github.com/RaphiMC/ImmediatelyFast): Improves framerate on systems when your CPU is the bottleneck and improves GPU throughput by batching draw calls. See the GitHub README for more details.
 - [Indium](https://github.com/comp500/Indium): An addon for Sodium that provides Fabric API support. This mod is not a dependency of anything else in my modpacks but for some reason block entities such as chests render strangely without it.
@@ -25,6 +26,7 @@ All of that previous paragraph is well and good, but I wouldn't have Fabric modp
 - [Sodium](https://github.com/CaffeineMC/sodium-fabric): **The** mod to use for Minecraft optimization. Vastly outperforms OptiFine and OptiFabric on most modern hardware (anything that supports OpenGL 4.6+) in improving FPS.
 - [Sodium Extra](https://modrinth.com/mod/PtjYWJkn): A Sodium addon that ports additional OptiFine features such as animation and particle settings.
 - [Starlight](https://github.com/PaperMC/Starlight): Significantly improves the Minecraft lighting engine which results in better FPS. This mod will be removed from my modpacks when Monumenta updates to Minecraft 1.20+ as Mojang significantly overhauled the vanilla lighting engine and fixed many of the performance issues Starlight addresses.
+- [Yet Another Config Lib](https://github.com/isXander/YetAnotherConfigLib): Dependency of Zoomify.
 - [YOSBR](https://github.com/shedaniel/your-options-shall-be-respected) (Your Options Shall Be Respected): Allows user-defined configuration files to take precedence when starting Minecraft. This modification is included to force better default configuration options, for power users, and for those who want to import a configuration file from a different Fabric installation into this one.
 - [Zoomify](https://github.com/isXander/Zoomify): The only QoL modification I've included in the lightweight pack as zoom is a highly used feature. This mod can be safely disabled if you dislike zoom mods.
 
