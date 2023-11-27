@@ -11,3 +11,6 @@ This is currently a work in progress; feel free to suggest edits or open new iss
 [3 - Editing your Fabric Mods and Installations](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/3-%E2%80%90-Editing-Fabric-Mods-and-Installations)\
 [4 - Common Issues and Troubleshooting](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/4-%E2%80%90-Common-Issues-and-Troubleshooting)\
 [Appendix A - Honorable Mentions, or Mods I Didn't Include](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/Appendix-A-%E2%80%90-Honorable-Mentions,-or-Mods-I-Didn't-Include)
+
+# The Page Recommended For No One Nevertheless I Wrote it
+[Appendix B - Setting Up a Modpack with the Vanilla Launcher](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/Appendix-B-%E2%80%90-Setting-Up-a-Modpack-with-the-Vanilla-Launcher)
