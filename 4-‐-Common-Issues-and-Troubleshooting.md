@@ -22,20 +22,20 @@ Adapted from the famous [#rp-discussion pinned post](https://discord.com/channel
   * Install NickNackGus's custom build of CIT Resewn available [here](https://discord.com/channels/313066655494438922/320923526133579776/1107360701028237394) (This is included by default if you use either one of my modpacks)
   * Switch from OptiFine/OptiFabric to a Fabric installation with Entity Model Features 1.0.2, Entity Texture Features 4.5.1, Enhanced Block Entities 0.9+, and CIT Resewn 1.1.3 (all for 1.19.4 or above).
   * Disable the Continuity mod
-  * If you are using Model Gap Fix, set Quad_expansion to 0 in the configuration
+  * If you are using Model Gap Fix, set Quad_expansion to 0 in the config
 
 * I'm using a Fabric installation and NPC/Iron Golems have missing textures and weird model issues
-  * Enable "Use OptiFine folder" in your Custom Entity Models configuration
   * Install Entity Model Features 1.0.2
-
+  * Enable "Use OptiFine folder" in your Custom Entity Models config
+  
 * Items in item frames don't have a custom texture
-  * If you are using MoreCulling, disable "Custom item frame renderer" in the configuration
+  * If you are using MoreCulling, disable "Custom item frame renderer" in the config
 
 * Sometimes blocks show up as custom trident textures
-  * If you are using ModernFix, disable "Dynamic Resources" in the configuration
+  * If you are using ModernFix, disable "mixin.perf.dynamic_resources" in the config
 
 * NPCs that previously were textured/had custom models are now villagers
-  * Downgrade Entity Texture Features to 4.5.1. Due to a quirk of OptiFine's pattern matching for names, some NPCs with colored names won't match the resource pack's expected pattern. This will hopefully be fixed in a future resource pack release.
+  * Downgrade Entity Texture Features to 4.5.1. Due to a quirk of OptiFine's pattern matching for text, some NPCs with colored names won't match the resource pack's expected pattern. This will hopefully be fixed in a future resource pack release.
 
 * Custom trident textures don't work when held
   * Download and install [Njol's Unofficial Monumenta Mod](https://modrinth.com/mod/unofficial-monumenta-mod)
