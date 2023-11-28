@@ -29,18 +29,40 @@ Unfortunately, Prism doesn't have a clean way to upgrade/downgrade from one modp
 2. In the File Explorer (on Windows), navigate to `/.minecraft/config/`
 3. Most mod configuration files should be listed here. Some may be listed in a subfolder called "fabric".
 4. Open your desired configuration file with your text editor of choice, such as [Notepad++](https://notepad-plus-plus.org/).
+
 **Important Note:** Be careful modifying configuration files by hand. Most mods will attempt to repair and restore broken/missing configuration files upon game startup, but it is possible to cause game crashes if you change values indiscriminantly. Read the official documentation for each mod that you wish to change.
 
 # Modrinth App
-This section is a WIP
+Before you can modify a Modrinth app instance, you must first specify that you wish to change it in the settings, on a per-instance basis.
+1. From your Library screen, right click on the instance you wish to modify and click "View Instance".
+2. In the left sidebar, click on "Options".
+3. In the "Modpack" section, click the "Unlock" button. The app will ask you to confirm you are really sure if you want to do this before you may begin editing your modpack.
+
 ## Updating and Downgrading a Pre-Built Modpack
+1. From your Library screen, right click on the instance you wish to modify and click "View Instance".
+2. If you are not there already, click on "Content" in the left sidebar.
+3. Click the "Update Modpack" button on the top right. This will prompt the app to search for a later version of the modpack, which may include additional mods or updates to existing mods.
 
 ## Updating and Downgrading Specific Mods
 ### Specific Upgrades
+1. From your Library screen, right click on the instance you wish to modify and click "View Instance".
+2. If you are not there already, click on "Content" in the left sidebar.
+3. In the list of mods, one of the actions you can take is "Update Project". This will update only this specific mod to the latest version available.
 
 ### Specific Downgrades
+1. From your Library screen, right click on the instance you wish to modify and click "View Instance".
+2. If you are not there already, click on "Content" in the left sidebar.
+3. Click on the "Add content" button in the top box.
+4. Search for the mod you wish to downgrade, and install the earlier version first.
+5. Remove the later version of the mod by returning to the "Content" page in the instance settings and click the "Remove project" button on the mod.
 
 ## Editing your Configuration Files
+1. From your Library screen, right click on the instance you wish to modify and click "Open folder".
+2. In the File Explorer (on Windows), navigate to `/config/`
+3. Most mod configuration files should be listed here. Some may be listed in a subfolder called "fabric".
+4. Open your desired configuration file with your text editor of choice, such as [Notepad++](https://notepad-plus-plus.org/).
+
+**Important Note:** Be careful modifying configuration files by hand. Most mods will attempt to repair and restore broken/missing configuration files upon game startup, but it is possible to cause game crashes if you change values indiscriminantly. Read the official documentation for each mod that you wish to change.
 
 # Using YOSBR
-You Options Shall Be Respected (YOSBR) allows you to force mods and the game to use the options you set. It does by loading them from a separate folder located at `/.minecraft/config/yosbr/config/`. If you are importing options from a different Fabric instance, copy and paste your configuration files to that folder. You can also set a default `options.txt` file for Minecraft by creating an override at `/.minecraft/config/yosbr/options.txt`.
+You Options Shall Be Respected (YOSBR) allows you to force mods and the game to use the options you set. It does by loading them from a separate folder located at `/.minecraft/config/yosbr/config/` in Prism instances and at `/config/yosbr/config/` on Modrinth app instances. If you are importing options from a different Fabric instance, copy and paste your configuration files to that folder. You can also set a default `options.txt` file for Minecraft by creating an override at `/config/yosbr/options.txt`.
