@@ -18,7 +18,7 @@ Adapted from the famous [#rp-discussion pinned post](https://discord.com/channel
   * If you are using a Fabric installation, install Entity Model Features 1.0.2, Entity Texture Features 4.5.1, Enhanced Block Entities 0.9+, and CIT Resewn 1.1.3 (all for 1.19.4 or above). Do not use both OptiFabric and these mods at the same time.
 
 * Custom textures with animations cause frame drops or the resource pack in general causes frame drops
-  * In /.minecraft/config/citresewn.json, change "cache_ms": 50 to "cache_ms": 5000 (This is the default if you use either one of my modpacks)
+  * In `/.minecraft/config/citresewn.json`, change `"cache_ms": 50` to `"cache_ms": 5000` (This is the default if you use either one of my modpacks)
   * Install NickNackGus's custom build of CIT Resewn available [here](https://discord.com/channels/313066655494438922/320923526133579776/1107360701028237394) (This is included by default if you use either one of my modpacks)
   * Switch from OptiFine/OptiFabric to a Fabric installation with Entity Model Features 1.0.2, Entity Texture Features 4.5.1, Enhanced Block Entities 0.9+, and CIT Resewn 1.1.3 (all for 1.19.4 or above).
   * Disable the Continuity mod
