@@ -31,4 +31,12 @@ All of that previous paragraph is well and good, but I wouldn't have Fabric modp
 - [Zoomify](https://github.com/isXander/Zoomify): The only QoL modification I've included in the lightweight pack as zoom is a highly used feature. This mod can be safely disabled if you dislike zoom mods.
 
 # Justifications for Modifications (Full-Fat Exclusive)
-This section is WIP
+- [Better Advancements](https://github.com/way2muchnoise/BetterAdvancements): Significantly improves the usability of Monumenta's advancements (e.g. the Handbook).
+- [Better Ping Display](https://github.com/vladmarica/better-ping-display-fabric): Better than vanilla ping display. Helps identify latency issues and is just plain better than the "full bars" that don't change until the client's ping goes above 150ms which is already an absurdly high amount.
+- [Capes](https://github.com/CaelTheColher/Capes): Because they're cool
+- [Dynamic FPS](https://github.com/juliand665/Dynamic-FPS): Saves on computer resources while Minecraft is in the background or minimized. Useful for frequent tab switchers
+- [Dynamic Fullbright](https://github.com/Provismet/Dynamic-Fullbright): Allows the game to render dark areas in the game without compromising lighting cues and the aesthetic quality of certain game environments.
+- [EntityCulling-Fabric](https://github.com/tr7zw/EntityCulling): Improves game rendering by culling entities that the player cannot see. Greatly improves performance on modern (read: multi-core) CPUs but it does introduce a few edge cases like entities disappearing for a few ticks when they should be visible.
+- [ModernFix](https://github.com/embeddedt/ModernFix): Optimization mod that trades some stability for solid performance improvements. Generally does not cause problems, but if your system is suffering from crashes consult the [Summary of Patches](https://github.com/embeddedt/ModernFix/wiki/1.19.4-Summary-of-Patches) and change your config accordingly.
+- [More Culling](https://github.com/FxMorin/MoreCulling): Focuses on block entity/blocks with blockstate culling, as opposed to EntityCulling's focus on entity culling. However, it has a similar issue where some blocks may be invisible for a few ticks when they should be visible.
+- [Unofficial Monumenta Mod](https://github.com/Njol/UnofficialMonumentaMod): **The** Monumenta QoL mod. Includes features such as a skill cooldown display, custom effects, Rich Discord Presence, and more.
