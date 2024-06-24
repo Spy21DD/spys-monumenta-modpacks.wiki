@@ -31,7 +31,7 @@ Adapted from the famous [#rp-discussion pinned post](https://discord.com/channel
   * Update to Monumenta Resource Pack 5.0.1+
 
 * I'm using a Fabric installation and NPC/Iron Golems have missing textures and/or weird model issues
-  * Install Entity Model Features 2.0.2
+  * Update Entity Model Features to 2.0.2+
   * Enable "Use OptiFine folder" in your Custom Entity Models config
   
 * Items in item frames don't have a custom texture
@@ -48,7 +48,7 @@ Adapted from the famous [#rp-discussion pinned post](https://discord.com/channel
   * Download and install [Njol's Unofficial Monumenta Mod](https://modrinth.com/mod/unofficial-monumenta-mod)
 
 * Custom trident textures don't work when the trident is thrown
-  * Use [Vlado's Gross Hacks](https://github.com/Vladomeme/gross-hacks/releases/). Be warned that this may impact your computer's performance.
+  * Use [Vlado's Gross Hacks](https://github.com/Vladomeme/gross-hacks/releases/). Be warned that this will impact your computer's performance when many tridents are present in an area.
 
 # Monumenta Music Pack Issues
 * The custom music doesn't seem to play
