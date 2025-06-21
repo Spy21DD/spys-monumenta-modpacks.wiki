@@ -10,6 +10,8 @@
   * Refer to my guide on how to install Java [here](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/1-%E2%80%90-Setting-up-a-Third-Party-Launcher#instructions)
 * One of my mods is preventing my game from loading
   * This could be caused by a variety of issues. The most common problem is that you're missing a dependency. Read any crash/loader reports carefully and look for names of mods. You may need to perform updates, or try disabling/removing offending mods.
+* Minecraft loads and starts up, but none of my mods from a modpack seem to work
+  * You may have only downloaded the `.mrpack` file. This file only specifies links to mods on Modrinth that certain launchers use when setting up modpacks. Follow the directions listed [here](https://github.com/Spy21DD/spys-monumenta-modpacks/wiki/1-%E2%80%90-Setting-up-a-Third-Party-Launcher#instructions) to set up a third-party launcher.
 
 # Monumenta Resource Pack Issues
 Adapted from the famous [#rp-discussion pinned post](https://discord.com/channels/313066655494438922/481866127471804427/1105461367848325160)
