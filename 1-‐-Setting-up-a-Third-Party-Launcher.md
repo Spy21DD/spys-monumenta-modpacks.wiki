@@ -1,9 +1,9 @@
 # Why Do I Need a Third-Party Launcher?
 TL;DR: for convenience.\
 For a longer explanation, any third party launcher worth its salt will have at least these three things that make it better than the vanilla Minecraft launcher:
-1. It is open-source and thus easy to modify and troubleshoot
-2. It will have faster loading times because it doesn't have built in telemetry and other frankly spooky features
-3. It offers greater convenience than the vanilla launcher's "installations" system for downloading, installing, and managing modifications
+1. It offers greater convenience than the vanilla launcher's "installations" system for downloading, installing, and managing modifications 
+2. It will have faster loading times because it doesn't have the Minecraft launcher's built in telemetry and other bloat/spooky features
+3. It is open-source and thus easy to modify and troubleshoot
 
 The following sections detail two launchers that I personally recommend, and both will work with my modpacks.
 
@@ -22,8 +22,12 @@ Prism is a full-featured third-party Minecraft launcher that allows you to insta
 5. When you open the launcher for the first time, select your desired language.
 6. If Prism does not detect a version of Java, you will be required to select a default version. In the rare circumstance where you have no versions of Java installed, follow these substeps:
 * Visit https://adoptium.net/temurin/releases/
-* In the dropdown boxes, select your OS, architecture, "JRE" for package type, and "17 - LTS" for Version. Download the .msi listed below if you are on Windows. If you decide to play on a different version of Minecraft, you will need to install Java JRE versions 8 and 11 depending on the version.
-* Run the .msi file with administrator permissions. 
+* Click "All Versions" then in the dropdown boxes select your OS and architecture. Depending on the Minecraft version(s) you will use, select the corresponding version in the "Version" dropdown box and download the corresponding Java Runtime Environments (JRE) version as a .msi file (if you're on MacOS or Linux, you will need to use a package manager or the .zip file instead):
+  * Minecraft 1.16.5 and below: 8 - LTS
+  * Minecraft 1.17.*: 16
+  * Minecraft 1.18.*: 17 - LTS
+  * Minecraft 1.20.5 and above: 21 - LTS
+* Run the .msi file with administrator permissions.
 * Allow the installer to run with the default settings, but make sure it sets your JAVA_HOME environment variable and associates .jar files.
 7. Select your desired icons, widgets, and cat on the following screen (yes, the cat is important).
 8. In the top right corner of the launcher click on the "Accounts" button and select "Manage Accounts..." from the dropdown.
